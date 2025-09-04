@@ -48,7 +48,10 @@ The server is started with the API key or auth token that you use with your Smar
 
 ### VS Code with Copilot
 
-For the quickest setup, use the "MCP: Add server…" command in the Command Palette to add the `@smartbear/mcp` npm package.
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_smartbear_mcp-0098FF?style=flat-square&logo=visualstudiocode&logoColor=ffffff)](vscode:mcp/install?%7B%22name%22%3A%22smartbear%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22%40smartbear%2Fmcp%40latest%22%5D%2C%22env%22%3A%7B%22BUGSNAG_AUTH_TOKEN%22%3A%22%5C%5C%24%7Binput%3Abugsnag_auth_token%7D%22%2C%22BUGSNAG_PROJECT_API_KEY%22%3A%22%5C%5C%24%7Binput%3Abugsnag_project_api_key%7D%22%2C%22REFLECT_API_TOKEN%22%3A%22%5C%5C%24%7Binput%3Areflect_api_token%7D%22%2C%22API_HUB_API_KEY%22%3A%22%5C%5C%24%7Binput%3Aapi_hub_api_key%7D%22%2C%22PACT_BROKER_BASE_URL%22%3A%22%5C%5C%24%7Binput%3Apact_broker_base_url%7D%22%2C%22PACT_BROKER_TOKEN%22%3A%22%5C%5C%24%7Binput%3Apact_broker_token%7D%22%2C%22PACT_BROKER_USERNAME%22%3A%22%5C%5C%24%7Binput%3Apact_broker_username%7D%22%2C%22PACT_BROKER_PASSWORD%22%3A%22%5C%5C%24%7Binput%3Apact_broker_password%7D%22%7D%2C%22inputs%22%3A%5B%7B%22id%22%3A%22bugsnag_auth_token%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22BugSnag%20Auth%20Token%20-%20leave%20blank%20to%20disable%20BugSnag%20tools%22%2C%22password%22%3Atrue%7D%2C%7B%22id%22%3A%22bugsnag_project_api_key%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22BugSnag%20Project%20API%20Key%20-%20for%20single%20project%20interactions%22%2C%22password%22%3Afalse%7D%2C%7B%22id%22%3A%22reflect_api_token%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22Reflect%20API%20Token%20-%20leave%20blank%20to%20disable%20Reflect%20tools%22%2C%22password%22%3Atrue%7D%2C%7B%22id%22%3A%22api_hub_api_key%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22API%20Hub%20API%20Key%20-%20leave%20blank%20to%20disable%20API%20Hub%20tools%22%2C%22password%22%3Atrue%7D%2C%7B%22id%22%3A%22pact_broker_base_url%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22PactFlow%20or%20Pact%20Broker%20base%20url%20-%20leave%20blank%20to%20disable%20the%20tools%22%2C%22password%22%3Atrue%7D%2C%7B%22id%22%3A%22pact_broker_token%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22PactFlow%20Authentication%20Token%22%2C%22password%22%3Atrue%7D%2C%7B%22id%22%3A%22pact_broker_username%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22Pact%20Broker%20Username%22%7D%2C%7B%22id%22%3A%22pact_broker_password%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22Pact%20Broker%20Password%22%2C%22password%22%3Atrue%7D%5D%7D)
+[![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_smartbear_mcp-24bfa5?style=flat-square&logo=visualstudiocode&logoColor=ffffff)](vscode-insiders:mcp/install?%7B%22name%22%3A%22smartbear%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22%40smartbear%2Fmcp%40latest%22%5D%2C%22env%22%3A%7B%22BUGSNAG_AUTH_TOKEN%22%3A%22%5C%5C%24%7Binput%3Abugsnag_auth_token%7D%22%2C%22BUGSNAG_PROJECT_API_KEY%22%3A%22%5C%5C%24%7Binput%3Abugsnag_project_api_key%7D%22%2C%22REFLECT_API_TOKEN%22%3A%22%5C%5C%24%7Binput%3Areflect_api_token%7D%22%2C%22API_HUB_API_KEY%22%3A%22%5C%5C%24%7Binput%3Aapi_hub_api_key%7D%22%2C%22PACT_BROKER_BASE_URL%22%3A%22%5C%5C%24%7Binput%3Apact_broker_base_url%7D%22%2C%22PACT_BROKER_TOKEN%22%3A%22%5C%5C%24%7Binput%3Apact_broker_token%7D%22%2C%22PACT_BROKER_USERNAME%22%3A%22%5C%5C%24%7Binput%3Apact_broker_username%7D%22%2C%22PACT_BROKER_PASSWORD%22%3A%22%5C%5C%24%7Binput%3Apact_broker_password%7D%22%7D%2C%22inputs%22%3A%5B%7B%22id%22%3A%22bugsnag_auth_token%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22BugSnag%20Auth%20Token%20-%20leave%20blank%20to%20disable%20BugSnag%20tools%22%2C%22password%22%3Atrue%7D%2C%7B%22id%22%3A%22bugsnag_project_api_key%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22BugSnag%20Project%20API%20Key%20-%20for%20single%20project%20interactions%22%2C%22password%22%3Afalse%7D%2C%7B%22id%22%3A%22reflect_api_token%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22Reflect%20API%20Token%20-%20leave%20blank%20to%20disable%20Reflect%20tools%22%2C%22password%22%3Atrue%7D%2C%7B%22id%22%3A%22api_hub_api_key%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22API%20Hub%20API%20Key%20-%20leave%20blank%20to%20disable%20API%20Hub%20tools%22%2C%22password%22%3Atrue%7D%2C%7B%22id%22%3A%22pact_broker_base_url%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22PactFlow%20or%20Pact%20Broker%20base%20url%20-%20leave%20blank%20to%20disable%20the%20tools%22%2C%22password%22%3Atrue%7D%2C%7B%22id%22%3A%22pact_broker_token%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22PactFlow%20Authentication%20Token%22%2C%22password%22%3Atrue%7D%2C%7B%22id%22%3A%22pact_broker_username%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22Pact%20Broker%20Username%22%7D%2C%7B%22id%22%3A%22pact_broker_password%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22Pact%20Broker%20Password%22%2C%22password%22%3Atrue%7D%5D%7D)
+
+For the quickest setup, either use the badge deeplink or the "MCP: Add server…" command in the Command Palette to add the `@smartbear/mcp` npm package.
 
 <details>
 <summary><strong>📋 Manual installation</strong></summary>
@@ -117,15 +120,14 @@ Alternatively, you can use `npx` (or globally install) the `@smartbear/mcp` pack
       {
          "id": "pact_broker_username",
          "type": "promptString",
-         "description": "Pact Broker Username",
-         "password": true
+         "description": "Pact Broker Username"
       },
       {
          "id": "pact_broker_password",
          "type": "promptString",
          "description": "Pact Broker Password",
          "password": true
-      },
+      }
   ]
 }
 ```
